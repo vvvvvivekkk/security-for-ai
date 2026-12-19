@@ -1,16 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Security for AI: learn how AI systems are attacked and how to protect them">
-  <rect width="1200" height="320" rx="18" fill="#0f2233"/>
-  <text x="64" y="138" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">Security for AI</text>
-  <text x="66" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#b9cbd9">Learn how AI systems are attacked,</text>
-  <text x="66" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#b9cbd9">and how to protect them. From zero.</text>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle">
-    <path d="M790 88 H872" stroke="#ff8a65" stroke-width="3" stroke-dasharray="7 6"/>
-    <path d="M790 232 H872" stroke="#ff8a65" stroke-width="3" stroke-dasharray="7 6"/>
-    <path d="M878 88 L926 70 L974 88 V160 C974 200 950 228 926 242 C902 228 878 200 878 160 Z" fill="#17384f" stroke="#5cc8a1" stroke-width="4"/>
-    <path d="M904 152 L921 170 L950 134" fill="none" stroke="#5cc8a1" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="690" y="64" width="100" height="48" rx="8" fill="#17384f" stroke="#ff8a65" stroke-width="2"/><text x="740" y="95" fill="#ffd2c2">Email</text>
-    <rect x="690" y="208" width="100" height="48" rx="8" fill="#17384f" stroke="#ff8a65" stroke-width="2"/><text x="740" y="239" fill="#ffd2c2">Web</text>
-    <path d="M980 160 H1034" stroke="#5cc8a1" stroke-width="3"/>
-    <rect x="1034" y="130" width="104" height="60" rx="8" fill="#5cc8a1"/><text x="1086" y="167" fill="#0f2233" font-weight="700" font-size="24">AI</text>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-label="Security for AI. AI will get fooled. Build it so nothing important breaks. A free guide in plain English, starting from zero."><rect width="900" height="330" rx="16" fill="#0f2233"/><g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="48" y="128" font-size="60" fill="#ffffff" font-weight="700" text-anchor="start">Security for AI</text><text x="50" y="184" font-size="30" fill="#ff8a65" font-weight="600" text-anchor="start">AI will get fooled.</text><text x="50" y="226" font-size="27" fill="#5cc8a1" font-weight="600" text-anchor="start">Build it so nothing important breaks.</text><text x="50" y="284" font-size="21" fill="#b9cbd9" font-weight="400" text-anchor="start">A free guide in plain English. Start from zero.</text><path d="M690 92 l66 -24 66 24 v84 c0 56 -34 88 -66 104 c-32 -16 -66 -48 -66 -104 z" fill="#17384f" stroke="#5cc8a1" stroke-width="5"/><path d="M724 168 l24 26 42 -52" fill="none" stroke="#5cc8a1" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
